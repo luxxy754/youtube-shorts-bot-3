@@ -101,24 +101,6 @@
   },
   "_recent": [
     {
-      "date": "2026-10-22T18:31:31",
-      "category": "social psychology: crowds, conformity, persuasion, why we copy others",
-      "format": "story",
-      "title": "Why you start talking like strangers #habits",
-      "fact": "People automatically copy the vocal tone, speech rate, and accent of strangers during brief conversations, an unconscious form of social tuning called phonetic convergence used to build instant rapport.",
-      "video_id": "ZkcMDZpGzSM",
-      "channel": "Channel 3"
-    },
-    {
-      "date": "2026-10-22T22:21:17",
-      "category": "social psychology: crowds, conformity, persuasion, why we copy others",
-      "format": "psychology_effect",
-      "title": "Why You Avoid Empty Restaurants",
-      "fact": "An informational cascade occurs when individuals make decisions based on the observed actions of others, assuming the crowd possesses superior information even when their own senses suggest otherwise.",
-      "video_id": "RO2JwFPG40E",
-      "channel": "Channel 1"
-    },
-    {
       "date": "2026-10-22T22:26:06",
       "category": "psychology of first impressions, attraction and body language (well-established findings)",
       "format": "myth_vs_truth",
@@ -894,6 +876,24 @@
       "title": "The Hidden Rule of First Impressions 👀",
       "fact": "Evolutionary social psychology shows the human brain evaluates warmth and trustworthiness before judging competence or physical attractiveness in first impressions.",
       "video_id": "-_eiY6S3dzA",
+      "channel": "Channel 3"
+    },
+    {
+      "date": "2026-11-28T21:51:07",
+      "category": "everyday human behaviour: why people do small things with family, friends and co-workers",
+      "format": "story",
+      "title": "Why Everyone Looks Mad at You 😐",
+      "fact": "The human brain's threat-detection system instinctively misinterprets neutral or blank facial expressions as hostile rather than simply exhausted or preoccupied.",
+      "video_id": "cR1jLmAwaEE",
+      "channel": "Channel 1"
+    },
+    {
+      "date": "2026-11-28T22:03:13",
+      "category": "social psychology: crowds, conformity, persuasion, why we copy others",
+      "format": "personal_what_if",
+      "title": "Why Free Samples Make You Buy Things You Hate 🛒",
+      "fact": "Accepting an unsolicited gift or free sample triggers the evolutionary norm of reciprocity, compelling people to buy unwanted items to relieve an immediate psychological sense of social indebtedness.",
+      "video_id": "yZNLzgJC5mg",
       "channel": "Channel 3"
     }
   ]
