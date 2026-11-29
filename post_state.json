@@ -671,12 +671,18 @@
       "time": "17:06",
       "channel": "Channel 3",
       "video_id": "yZNLzgJC5mg"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "17:01",
+      "channel": "Channel 3",
+      "video_id": "iBIkBAGJ44A"
     }
   ],
   "last_post_date_et_Channel 2": "2026-11-17",
   "last_post_time_et_Channel 2": "17:35",
   "last_video_id_Channel 2": "RxJuIiKcufU",
-  "last_post_date_et_Channel 3": "2026-11-28",
-  "last_post_time_et_Channel 3": "17:06",
-  "last_video_id_Channel 3": "yZNLzgJC5mg"
+  "last_post_date_et_Channel 3": "2026-11-29",
+  "last_post_time_et_Channel 3": "17:01",
+  "last_video_id_Channel 3": "iBIkBAGJ44A"
 }
