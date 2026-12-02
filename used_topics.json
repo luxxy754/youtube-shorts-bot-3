@@ -101,24 +101,6 @@
   },
   "_recent": [
     {
-      "date": "2026-10-24T00:39:52",
-      "category": "social psychology: crowds, conformity, persuasion, why we copy others",
-      "format": "personal_what_if",
-      "title": "Why you copy strangers without realizing it 👥",
-      "fact": "People unconsciously mirror the postures, mannerisms, and vocal rhythms of strangers during conversation—known as the chameleon effect—which automatically increases mutual rapport and social trust.",
-      "video_id": "Pumn6Qaxkdw",
-      "channel": "Channel 2"
-    },
-    {
-      "date": "2026-10-24T20:48:27",
-      "category": "emotions, mood and how people react when someone hurts them",
-      "format": "story",
-      "title": "Why Being Hurt Makes Us Petty 🍩 #relationships",
-      "fact": "Experiencing emotional hurt triggers psychological victim entitlement, leading people to unconsciously break minor rules and act more selfishly to restore perceived fairness.",
-      "video_id": "UvitZ_6-FG8",
-      "channel": "Channel 1"
-    },
-    {
       "date": "2026-10-24T20:58:20",
       "category": "emotions, mood and how people react when someone hurts them",
       "format": "myth_vs_truth",
@@ -893,6 +875,22 @@
       "fact": "The Ostrich Effect causes people to deliberately avoid checking negative feedback because processing the true cost feels more painful than the initial error.",
       "video_id": "ZpCvtiHZozM",
       "channel": "Channel 1"
+    },
+    {
+      "date": "2026-12-02T21:02:47",
+      "category": "psychology of first impressions, attraction and body language (well-established findings)",
+      "format": "psychology_effect",
+      "title": "Why a cheap bonus ruins a great gift 🎁 #shorts #facts",
+      "fact": "The presenter's paradox shows that adding a cheap item to an expensive gift lowers its overall perceived value because the human brain averages out the total appeal instead of adding them together.",
+      "video_id": "XAWklh1Z_Kw",
+      "channel": "Channel 1"
+    },
+    {
+      "date": "2026-12-02T21:10:34",
+      "category": "everyday human behaviour: why people do small things with family, friends and co-workers",
+      "format": "myth_vs_truth",
+      "title": "Why you smile at the worst times 😬 #relationships",
+      "fact": "Nervous smiling during bad news or confrontation is an evolved appeasement display meant to reduce perceived social threat."
     }
   ]
 }
