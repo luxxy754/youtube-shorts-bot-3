@@ -101,33 +101,6 @@
   },
   "_recent": [
     {
-      "date": "2026-10-24T20:58:20",
-      "category": "emotions, mood and how people react when someone hurts them",
-      "format": "myth_vs_truth",
-      "title": "Why Crying Alone Makes You Hurt Worse 💔",
-      "fact": "Crying alone does not reliably bring catharsis; social psychology demonstrates tears evolved as a social distress signal that primarily brings relief when others respond with comforting support.",
-      "video_id": "9FvCmHQQm9g",
-      "channel": "Channel 2"
-    },
-    {
-      "date": "2026-10-25T01:10:22",
-      "category": "friendship, texting, jealousy and loneliness (well-established findings only)",
-      "format": "psychology_effect",
-      "title": "Why Your Friends Misunderstand Your Texts 📱",
-      "fact": "The closeness-communication bias causes people to communicate less clearly with close friends than with strangers because they overestimate how well friends understand their vague cues.",
-      "video_id": "71ccyE0e7zM",
-      "channel": "Channel 3"
-    },
-    {
-      "date": "2026-10-25T17:48:10",
-      "category": "psychology of first impressions, attraction and body language (well-established findings)",
-      "format": "story",
-      "title": "What Someone's Feet Are Secretly Telling You 👀",
-      "fact": "Lower body orientation reflects genuine social focus and intent because people consciously manage their facial expressions but rarely regulate where their feet are pointed.",
-      "video_id": "Nl1AYT4z_0E",
-      "channel": "Channel 3"
-    },
-    {
       "date": "2026-10-25T20:53:54",
       "category": "emotions, mood and how people react when someone hurts them",
       "format": "personal_what_if",
@@ -891,6 +864,31 @@
       "format": "myth_vs_truth",
       "title": "Why you smile at the worst times 😬 #relationships",
       "fact": "Nervous smiling during bad news or confrontation is an evolved appeasement display meant to reduce perceived social threat."
+    },
+    {
+      "date": "2026-12-04T00:45:57",
+      "category": "emotions, mood and how people react when someone hurts them",
+      "format": "personal_what_if",
+      "title": "Why Hurt Replays In Your Head 🧠 #shorts #psychology",
+      "fact": "Suppressing emotional hurt after social rejection or insults prevents the brain from processing the threat, triggering repetitive rumination that continually reactivates the HPA axis and stress response.",
+      "video_id": "_OeepsfSaCc",
+      "channel": "Channel 1"
+    },
+    {
+      "date": "2026-12-04T01:12:32",
+      "category": "social psychology: crowds, conformity, persuasion, why we copy others",
+      "format": "psychology_effect",
+      "title": "You Clap Softer In Big Crowds",
+      "fact": "People exert less effort when working in a group than when acting alone because personal accountability fades."
+    },
+    {
+      "date": "2026-12-04T01:32:55",
+      "category": "friendship, texting, jealousy and loneliness (well-established findings only)",
+      "format": "story",
+      "title": "Why a Period in a Text Feels Hostile 💬 #shorts #facts",
+      "fact": "Ending short text messages with a period is perceived as cold or insincere because informal digital messaging relies on punctuation to signal emotional tone.",
+      "video_id": "uD42lzjA-i4",
+      "channel": "Channel 3"
     }
   ]
 }
