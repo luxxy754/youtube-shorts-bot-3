@@ -14,9 +14,9 @@
       "video_id": "PdFzqEaVnPY"
     }
   },
-  "last_post_date_et_Channel 1": "2026-12-05",
-  "last_post_time_et_Channel 1": "16:59",
-  "last_video_id_Channel 1": "qoVmNwE5KNo",
+  "last_post_date_et_Channel 1": "2026-12-08",
+  "last_post_time_et_Channel 1": "19:49",
+  "last_video_id_Channel 1": "mFfjdAnBeT0",
   "history": [
     {
       "date": "2026-10-14",
@@ -719,12 +719,24 @@
       "time": "17:15",
       "channel": "Channel 3",
       "video_id": "LpV6AodIdho"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "19:49",
+      "channel": "Channel 1",
+      "video_id": "mFfjdAnBeT0"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "20:00",
+      "channel": "Channel 3",
+      "video_id": "JfNYfFgL5FA"
     }
   ],
   "last_post_date_et_Channel 2": "2026-11-17",
   "last_post_time_et_Channel 2": "17:35",
   "last_video_id_Channel 2": "RxJuIiKcufU",
-  "last_post_date_et_Channel 3": "2026-12-05",
-  "last_post_time_et_Channel 3": "17:15",
-  "last_video_id_Channel 3": "LpV6AodIdho"
+  "last_post_date_et_Channel 3": "2026-12-08",
+  "last_post_time_et_Channel 3": "20:00",
+  "last_video_id_Channel 3": "JfNYfFgL5FA"
 }

@@ -101,33 +101,6 @@
   },
   "_recent": [
     {
-      "date": "2026-10-27T23:53:24",
-      "category": "everyday human behaviour: why people do small things with family, friends and co-workers",
-      "format": "myth_vs_truth",
-      "title": "Why Helpful People Annoy You #Shorts",
-      "fact": "Unsolicited help triggers a threat to perceived autonomy and competence, causing irritation rather than gratitude.",
-      "video_id": "mblKIaH0A6s",
-      "channel": "Channel 3"
-    },
-    {
-      "date": "2026-10-28T19:45:57",
-      "category": "friendship, texting, jealousy and loneliness (well-established findings only)",
-      "format": "story",
-      "title": "Why Left On Read Hurts So Much #Shorts",
-      "fact": "Response latency bias causes people to mistakenly view normal text delays as personal rejection.",
-      "video_id": "tIc3h6ws3XI",
-      "channel": "Channel 1"
-    },
-    {
-      "date": "2026-10-29T00:02:58",
-      "category": "everyday human behaviour: why people do small things with family, friends and co-workers",
-      "format": "psychology_effect",
-      "title": "How Friends Steal Your Memories #Shorts",
-      "fact": "Memory conformity leads people to unconsciously alter their own genuine memories to align with social peers, prioritizing interpersonal belonging and harmony over factual accuracy.",
-      "video_id": "Qc6Df1P3u4o",
-      "channel": "Channel 3"
-    },
-    {
       "date": "2026-10-29T19:41:07",
       "category": "everyday human behaviour: why people do small things with family, friends and co-workers",
       "format": "personal_what_if",
@@ -885,6 +858,31 @@
       "format": "personal_what_if",
       "title": "Why Your Eyes Betray Who You Like 👀 #shorts #mindset",
       "fact": "When you feel attraction, your nervous system automatically dilates your pupils to take in visual detail, and other people subconsciously perceive enlarged pupils as more attractive."
+    },
+    {
+      "date": "2026-12-09T00:45:22",
+      "category": "psychology of first impressions, attraction and body language (well-established findings)",
+      "format": "myth_vs_truth",
+      "title": "Why Hiding Your Hands Kills Trust #shorts #facts",
+      "fact": "Evolutionary psychology shows that hidden hands trigger subconscious threat responses, while visible palms build instant trust.",
+      "video_id": "mFfjdAnBeT0",
+      "channel": "Channel 1"
+    },
+    {
+      "date": "2026-12-09T00:52:36",
+      "category": "psychology of first impressions, attraction and body language (well-established findings)",
+      "format": "story",
+      "title": "Why That Head Tilt Builds Trust 🤝 #shorts #facts",
+      "fact": "Tilting the head sideways exposes the carotid area of the neck, an evolutionary vulnerability cue that nonverbally signals safety, low threat, and interpersonal warmth."
+    },
+    {
+      "date": "2026-12-09T00:57:21",
+      "category": "everyday human behaviour: why people do small things with family, friends and co-workers",
+      "format": "psychology_effect",
+      "title": "Why Asking for Favors Makes People Like You",
+      "fact": "The Ben Franklin effect shows that people like you more after doing you a small favor because cognitive dissonance compels their brain to justify the helpful act by concluding they like you.",
+      "video_id": "JfNYfFgL5FA",
+      "channel": "Channel 3"
     }
   ]
 }
